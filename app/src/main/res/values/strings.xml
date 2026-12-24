@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Tamim Downloader</string>
+    <string name="notification_channel_name">ডাউনলোড লিংক সার্ভার</string>
+    <string name="notification_channel_desc">ঐচ্ছিক লোকাল Wi-Fi লিংক সচল রাখে।</string>
+    <string name="notification_server_title">Tamim Downloader লোকাল সার্ভার চালু</string>
+    <string name="notification_server_stop">বন্ধ করুন</string>
+    <string name="nav_hub">হোম</string>
+    <string name="nav_files">ফাইল</string>
+    <string name="nav_history">হিস্ট্রি</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="cd_app_avatar">Tamim Downloader আইকন</string>
+    <string name="cd_copy_link">ডাউনলোড লিংক কপি করুন</string>
+    <string name="cd_share_link">ডাউনলোড লিংক শেয়ার করুন</string>
+    <string name="cd_qr_code">QR কোড দেখুন</string>
+    <string name="cd_pin_link">পিন করুন বা সরান</string>
+    <string name="cd_more_options">আরও অপশন</string>
+    <string name="cd_close">বন্ধ করুন</string>
+    <string name="cd_back">পিছনে যান</string>
+    <string name="cd_clear_search">সার্চ মুছুন</string>
+    <string name="cd_open_browser">ব্রাউজারে ডাউনলোড লিংক খুলুন</string>
+    <string name="cd_add_file">ফাইল বা ছবি নির্বাচন করুন</string>
+</resources>

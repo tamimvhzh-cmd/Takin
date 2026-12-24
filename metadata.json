@@ -1,0 +1,6 @@
+{
+  "name": "Tamim Downloader",
+  "description": "Turn photos, videos, documents, APKs, and installed apps into instant clickable Wi-Fi download links with QR codes and an advanced searchable history timeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
